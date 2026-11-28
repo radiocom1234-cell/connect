@@ -1,0 +1,176 @@
+<!index html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#eaf6ff">
+<title>CONNECT｜あなたに合うつながりを。</title>
+<style>
+:root{--navy:#173b68;--blue:#2e9fe8;--sky:#eaf6ff;--lav:#8c83f4;--ink:#263f5f;--muted:#66809b;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif;color:var(--ink);background:#fff;line-height:1.7}
+button{font:inherit}.wrap{width:min(1080px,92%);margin:auto}
+header{height:76px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy);font-size:clamp(23px,4vw,32px);font-weight:800;letter-spacing:.08em}
+.brand svg{width:43px;height:43px}.menu{border:0;background:transparent;color:var(--navy);font-size:26px}
+.hero{position:relative;overflow:hidden;background:linear-gradient(115deg,#f7fcff 0%,#e4f4ff 54%,#cdeaff 100%);border-radius:0 0 44px 44px}
+.hero-inner{min-height:570px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:20px;padding:38px 0 62px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#258bd0;font-size:13px;font-weight:700;letter-spacing:.12em}
+.eyebrow:before{content:"";width:25px;height:2px;background:#57b9ed}
+h1{font-size:clamp(34px,5.2vw,58px);line-height:1.35;letter-spacing:.02em;color:var(--navy);margin:17px 0}
+h1 span{color:#238fe0}.lead{font-size:clamp(15px,2vw,18px);color:#4e6c89;max-width:540px}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:18px;margin-top:25px;padding:16px 27px;border:0;border-radius:999px;background:linear-gradient(100deg,#27b8e9,#3d8ef0 58%,#9182ef);color:white;font-weight:750;font-size:17px;box-shadow:0 10px 24px #4a9fe744;cursor:pointer;text-decoration:none;transition:transform .2s}
+.cta:hover{transform:translateY(-2px)}.micro{font-size:12px;color:#718ba4;margin:12px 0 0 12px}
+.visual{position:relative;min-height:390px;display:grid;place-items:center}
+.visual .orb{position:absolute;border-radius:50%;filter:blur(1px);background:#fff8;width:260px;height:260px;right:10%;top:12%}
+.visual svg{width:100%;max-width:490px;position:relative;z-index:1;filter:drop-shadow(0 12px 18px #397eaa22)}
+.wave{position:absolute;bottom:-1px;left:0;width:100%;height:80px}
+.section{padding:66px 0}.section-title{text-align:center;color:var(--navy);font-size:clamp(23px,3vw,32px);margin:0 0 12px}.section-sub{text-align:center;color:var(--muted);margin:0 auto 34px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{background:#fff;border:1px solid #e0effb;border-radius:22px;padding:25px 20px;text-align:center;box-shadow:0 8px 25px #3679a00d}.ico{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#e9f5ff;color:#279ce2;font-size:27px;margin:0 auto 12px}.feature h3{margin:5px 0;color:var(--navy);font-size:17px}.feature p{margin:0;color:var(--muted);font-size:14px}
+.quiz{background:linear-gradient(145deg,#f1f9ff,#f8f7ff);padding:66px 0}.quiz-card{max-width:720px;margin:auto;background:#fff;border:1px solid #e1effa;border-radius:25px;padding:clamp(20px,4vw,38px);box-shadow:0 14px 40px #316c9712}
+.progress{height:7px;background:#eaf2fa;border-radius:99px;overflow:hidden;margin:18px 0 26px}.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,#35b5e9,#8d83ef);transition:width .25s}
+.qcount{font-size:13px;color:#3998d7;font-weight:700}.question{font-size:23px;color:var(--navy);margin:7px 0 20px}.choices{display:grid;gap:11px}.choice{width:100%;text-align:left;padding:15px 17px;border:1.5px solid #dceaf6;border-radius:14px;background:#fff;color:#34536f;cursor:pointer}.choice:hover,.choice.selected{border-color:#4ca9e7;background:#eff8ff;color:#145c97}.actions{display:flex;justify-content:space-between;align-items:center;margin-top:22px;gap:12px}.secondary{border:1px solid #d7e7f4;background:#fff;color:#55718b;border-radius:999px;padding:11px 18px;cursor:pointer}.next{border:0;border-radius:999px;background:linear-gradient(100deg,#28b4e7,#827ff0);color:#fff;padding:12px 25px;font-weight:700;cursor:pointer}.next:disabled{opacity:.4;cursor:not-allowed}
+.result{display:none}.result h3{color:var(--navy);font-size:25px}.result-box{background:#f0f8ff;border-radius:17px;padding:20px;margin:18px 0}.notice{font-size:12px;color:#71869a}.footer{padding:30px 0 42px;text-align:center;color:#8095a9;font-size:12px}.footer a{color:#6688a8}
+@media(max-width:760px){header{height:66px}.hero-inner{grid-template-columns:1fr;gap:0;padding:35px 0 58px}.hero-copy{position:relative;z-index:2}.visual{min-height:270px;margin-top:-5px}.visual svg{max-width:380px;width:92%}.features{grid-template-columns:1fr;gap:12px}.feature{display:flex;text-align:left;align-items:center;gap:16px;padding:17px}.ico{flex:0 0 52px;width:52px;height:52px;margin:0}.feature p{font-size:13px}.section{padding:50px 0}.quiz{padding:50px 0}.question{font-size:20px}}
+</style>
+</head>
+<body>
+<section class="hero" id="top">
+ <div class="wrap">
+  <header>
+   <a class="brand" href="#top" aria-label="CONNECT ホーム">
+    <svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M31 53 10 33C-2 19 15 3 29 15l3 4 4-4C50 3 67 19 55 33L31 53Z" stroke="#35AEEA" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M33 53 54 33C66 19 49 3 35 15l-3 4-4-4" stroke="#9182EF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    CONNECT
+   </a>
+   <button class="menu" aria-label="メニュー" onclick="document.getElementById('features').scrollIntoView({behavior:'smooth'})">☰</button>
+  </header>
+  <div class="hero-inner">
+   <div class="hero-copy">
+    <div class="eyebrow">YOUR CONNECTION, YOUR WAY</div>
+    <h1>出会いの選択を、<br><span>もっと自分らしく。</span></h1>
+    <p class="lead">たくさんあるマッチングサービス。あなたの価値観や目的から、ぴったりのサービスを見つけよう。</p>
+    <a class="cta" href="#diagnosis">無料相性診断をスタート <span aria-hidden="true">→</span></a>
+    <p class="micro">約3分・無料・登録不要</p>
+   </div>
+   <div class="visual" aria-label="つながりを表すハートのイラスト">
+    <div class="orb"></div>
+    <svg viewBox="0 0 520 410" role="img" aria-label="二人とハートをつなぐ光のライン">
+     <defs><linearGradient id="line" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#29B6E9"/><stop offset="1" stop-color="#9582F1"/></linearGradient><linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#c9e5f7"/></linearGradient></defs>
+     <circle cx="260" cy="190" r="155" fill="#fff" opacity=".28"/>
+     <path d="M35 118 C115 25 180 100 232 73 S330 22 388 75 S450 130 495 85" stroke="url(#line)" stroke-width="5" fill="none" stroke-linecap="round"/>
+     <path d="M260 58 C220 5 166 53 204 92 L260 142 316 92 C354 53 300 5 260 58Z" fill="#fff" fill-opacity=".7" stroke="url(#line)" stroke-width="6"/>
+     <path d="M60 320 Q180 245 260 302 T500 290" stroke="#fff" stroke-width="8" fill="none" opacity=".8"/>
+     <circle cx="177" cy="184" r="42" fill="#d8a17f"/><path d="M136 183 Q132 125 182 129 Q225 132 218 190 Q197 160 171 160 Q157 177 136 183" fill="#57483f"/>
+     <path d="M103 355 Q98 250 157 232 Q195 224 226 256 L247 390 H90Z" fill="url(#shirt)"/>
+     <circle cx="323" cy="188" r="42" fill="#e7b18e"/><path d="M282 190 Q270 126 325 127 Q370 132 364 202 Q344 157 315 157 Q301 178 282 190" fill="#493d3a"/>
+     <path d="M255 390 Q253 264 306 237 Q350 219 389 260 L430 390Z" fill="#fff"/>
+     <path d="M283 230 Q320 254 365 238" stroke="#e8c1a5" stroke-width="5" fill="none" opacity=".7"/>
+     <path d="M35 365 Q130 330 205 362 T500 350" stroke="#70c7e8" stroke-width="3" fill="none" opacity=".7"/>
+     <circle cx="90" cy="90" r="6" fill="#fff"/><circle cx="430" cy="180" r="8" fill="#fff"/><circle cx="445" cy="55" r="5" fill="#fff"/>
+    </svg>
+   </div>
+  </div>
+ </div>
+ <svg class="wave" viewBox="0 0 1440 100" preserveAspectRatio="none"><path d="M0 40 Q360 100 720 52 T1440 42 V100 H0Z" fill="#fff"/></svg>
+</section>
+<section class="section wrap" id="features">
+ <h2 class="section-title">CONNECTでできること</h2>
+ <p class="section-sub">自分に合うサービス選びを、わかりやすく。</p>
+ <div class="features">
+  <article class="feature"><div class="ico">⌕</div><div><h3>あなたに合うサービスがわかる</h3><p>目的や希望を整理して、選ぶヒントを見つけます。</p></div></article>
+  <article class="feature"><div class="ico">♡</div><div><h3>自分らしい選択ができる</h3><p>価値観やペースを大切にしたサービス選びをサポート。</p></div></article>
+  <article class="feature"><div class="ico">✓</div><div><h3>比較して納得できる</h3><p>料金や機能、安全対策などを確認して選べます。</p></div></article>
+ </div>
+</section>
+<section class="quiz" id="diagnosis">
+ <div class="wrap">
+  <h2 class="section-title">あなたに合うサービス診断</h2>
+  <p class="section-sub">5つの質問に答えて、選び方のヒントを見つけましょう。</p>
+  <div class="quiz-card">
+   <div id="quizArea">
+    <div class="qcount" id="qcount">QUESTION 1 / 5</div><div class="progress"><span id="bar"></span></div>
+    <h3 class="question" id="question">マッチングサービスを使う目的は？</h3>
+    <div class="choices" id="choices"></div>
+    <div class="actions"><button class="secondary" id="back" type="button" disabled>戻る</button><button class="next" id="next" type="button" disabled>次へ</button></div>
+   </div>
+   <div class="result" id="result">
+    <div class="qcount">YOUR RESULT</div><h3 id="resultTitle">診断結果</h3><p id="resultText"></p>
+    <div class="result-box" id="resultBox"></div>
+    <p class="notice">この診断はサービス選びの参考情報です。特定サービスとの適合性や出会いを保証するものではありません。掲載サービス・料金・条件は、公開前に公式情報で確認します。</p>
+    <div id="optionalArea" style="display:none;margin:18px 0"><p><strong>もっと詳しく診断する？</strong><br>追加3問で、選び方の傾向をさらに絞れます。</p><button class="next" onclick="startOptional()">追加3問で精度アップ</button></div><button class="next" onclick="restart()">もう一度診断する</button>
+   </div>
+  </div>
+ </div>
+</section>
+<footer class="footer wrap">© CONNECT <span id="year"></span>　|　サービス情報は公開前に確認・更新します。</footer>
+<script>
+const questions=[
+ {q:"マッチングサービスを使う目的は？",a:["将来を見据えたお相手を探したい","恋人を見つけたい","友達や趣味仲間も探したい"]},
+ {q:"相手との関係は、どんなペースで進めたい？",a:["時間をかけてじっくり知りたい","相性が合えば早めに会ってみたい","まずは気軽にやり取りしたい"]},
+ {q:"相手選びで特に大切にしたいことは？",a:["価値観や結婚観","趣味や好きなこと","人柄や会話の相性"]},
+ {q:"利用料金について、希望に近いのは？",a:["多少費用がかかっても真剣度を重視","料金と機能のバランスを重視","まずは無料で試したい"]},
+ {q:"サービスを選ぶとき、特に確認したいのは？",a:["本人確認や安全対策","会員層や利用目的","使いやすさや検索機能"]}
+];
+const optionalQuestions=[
+ {q:"相手を探すとき、どんな方法が好み？",a:["自分で条件を検索したい","おすすめや相性診断を活用したい","コミュニティや趣味から自然に探したい"]},
+ {q:"お相手の年齢について希望はある？",a:["同年代がいい","年上・年下も含め幅広く考えたい","年齢はあまり気にしない"]},
+ {q:"結婚について、今の気持ちに近いのは？",a:["できるだけ早く結婚を考えたい","交際を通じて考えていきたい","結婚よりも恋愛や交流を楽しみたい"]}
+];
+let step=0,answers=[],optionalAnswers=[],phase="basic";
+const $=id=>document.getElementById(id);
+function render(){
+ const activeQuestions=phase==="basic"?questions:optionalQuestions;
+ const q=activeQuestions[step];
+ const total=activeQuestions.length;
+ $("qcount").textContent=phase==="basic"?`QUESTION ${step+1} / 5`:`OPTION ${step+1} / 3`;
+ $("bar").style.width=`${(step+1)/total*100}%`;
+ $("question").textContent=q.q;$("choices").innerHTML="";
+ q.a.forEach((v,i)=>{const b=document.createElement("button");b.className="choice"+((phase==="basic"?answers[step]:optionalAnswers[step])===i?" selected":"");b.textContent=v;b.onclick=()=>{if(phase==="basic")answers[step]=i;else optionalAnswers[step]=i;render()};$("choices").appendChild(b)});
+ $("back").disabled=step===0;
+ $("next").disabled=(phase==="basic"?answers[step]:optionalAnswers[step])===undefined;
+ $("next").textContent=step===total-1?(phase==="basic"?"基本診断を見る":"詳しい結果を見る"):"次へ";
+}
+$("next").onclick=()=>{
+ if((phase==="basic"?answers[step]:optionalAnswers[step])===undefined)return;
+ const total=phase==="basic"?questions.length:optionalQuestions.length;
+ if(step<total-1){step++;render()}
+ else if(phase==="basic"){showBasicResult()}
+ else showFinalResult();
+};
+$("back").onclick=()=>{if(step>0){step--;render()}};
+function getProfile(){
+ const goal=answers[0],pace=answers[1],priority=answers[2],fee=answers[3],safety=answers[4];
+ let title,base,focus;
+ if(goal===0){title="婚活・将来重視タイプ";base="結婚や将来を見据えた関係づくりを重視";focus="婚活向け機能、結婚観のプロフィール項目、本人確認や安全対策"}
+ else if(goal===1){title="恋活・相性重視タイプ";base="恋愛につながる相性や関係の築きやすさを重視";focus="相性の見つけやすさ、検索・おすすめ機能、メッセージの使いやすさ"}
+ else {title="交流・友達探しタイプ";base="趣味や会話を通じた自然なつながりを重視";focus="趣味・コミュニティ機能、友達目的の利用可否、交流の幅"}
+ let nuance=priority===0?"価値観・将来観を大切にする":priority===1?"趣味・共通点からつながりたい":"会話や人柄の相性を大切にする";
+ let paceText=pace===0?"じっくり関係を築きたい":pace===1?"相性が合えば行動したい":"気軽なやり取りから始めたい";
+ let feeText=fee===0?"料金より真剣度を優先":fee===1?"料金と機能のバランス重視":"無料で試せる範囲を優先";
+ let safetyText=safety===0?"安全対策を最優先で確認":safety===1?"会員層や目的の一致を重視":"使いやすさ・検索機能を重視";
+ return {title,base,nuance,paceText,feeText,safetyText,focus};
+}
+function showBasicResult(){
+ $("quizArea").style.display="none";$("result").style.display="block";$("bar").style.width="100%";
+ const p=getProfile();
+ $("resultTitle").textContent=p.title;
+ $("resultText").textContent=p.base+"。あなたの回答から、サービス選びで重視したいポイントを整理しました。";
+ $("resultBox").innerHTML=`<strong>あなたの傾向</strong><br>${p.nuance}<br>${p.paceText}<br>${p.feeText}<br>${p.safetyText}<br><br><strong>比較するときの注目点</strong><br>${p.focus}`;
+ $("optionalArea").style.display="block";
+}
+function showFinalResult(){
+ const p=getProfile(),o=optionalAnswers;
+ let detail1=o[0]===0?"検索条件の細かさを重視":o[0]===1?"おすすめ・相性機能を重視":"コミュニティや趣味のつながりを重視";
+ let detail2=o[1]===0?"年齢層の相性を意識":o[1]===1?"年齢の幅を広めに検討":"年齢より相性や目的を優先";
+ let detail3=o[2]===0?"結婚時期を明確に意識":o[2]===1?"交際後に結婚を考える":"恋愛・交流を中心に考える";
+ $("resultTitle").textContent=p.title+"（詳細診断）";
+ $("resultText").textContent="基本5問と追加3問をもとに、選び方の優先順位をさらに絞りました。";
+ $("resultBox").innerHTML=`<strong>あなたの傾向</strong><br>${p.nuance}<br>${p.paceText}<br>${p.feeText}<br>${p.safetyText}<br><br><strong>追加回答から</strong><br>${detail1}<br>${detail2}<br>${detail3}<br><br><strong>比較するときの注目点</strong><br>${p.focus}`;
+ $("optionalArea").style.display="none";
+}
+function startOptional(){
+ phase="optional";step=0;optionalAnswers=[];$("result").style.display="none";$("quizArea").style.display="block";render();document.getElementById("diagnosis").scrollIntoView({behavior:"smooth"});
+}
+function restart(){step=0;answers=[];optionalAnswers=[];phase="basic";$("result").style.display="none";$("optionalArea").style.display="none";$("quizArea").style.display="block";render();document.getElementById("diagnosis").scrollIntoView({behavior:"smooth"})}
+$("year").textContent=new Date().getFullYear();render();
+</script>
+</body></html>
